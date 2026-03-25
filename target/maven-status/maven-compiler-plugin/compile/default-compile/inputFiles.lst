@@ -1,0 +1,9 @@
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\exception\ValidationException.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\controller\DeviceNoteController.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\repository\DeviceNoteRepository.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\service\DeviceNoteService.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\dto\CreateNoteRequest.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\entity\DeviceNote.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\dto\NoteResponse.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\exception\GlobalExceptionHandler.java
+D:\Project_2026\device-notes\device-notes\src\main\java\com\example\devicenotes\DeviceNotesApplication.java
