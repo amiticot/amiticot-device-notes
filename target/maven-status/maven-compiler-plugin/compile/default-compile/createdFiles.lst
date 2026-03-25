@@ -1,0 +1,9 @@
+com\example\devicenotes\repository\DeviceNoteRepository.class
+com\example\devicenotes\service\DeviceNoteService.class
+com\example\devicenotes\exception\ValidationException.class
+com\example\devicenotes\dto\CreateNoteRequest.class
+com\example\devicenotes\entity\DeviceNote.class
+com\example\devicenotes\DeviceNotesApplication.class
+com\example\devicenotes\controller\DeviceNoteController.class
+com\example\devicenotes\dto\NoteResponse.class
+com\example\devicenotes\exception\GlobalExceptionHandler.class
